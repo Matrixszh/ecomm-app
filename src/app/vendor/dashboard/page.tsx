@@ -80,21 +80,21 @@ export default function VendorDashboard() {
   return (
     <div className="max-w-5xl mx-auto px-4 py-10 space-y-8 bg-[var(--luxe-background)] text-[var(--luxe-text)]">
       {/* Store header */}
-      <div className="flex items-center justify-between">
-        <div>
-          <h1 className="text-2xl font-medium text-[var(--luxe-text)] font-display">{vendorProfile?.storeName}</h1>
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <div className="min-w-0">
+          <h1 className="break-words font-display text-2xl font-medium text-[var(--luxe-text)]">{vendorProfile?.storeName}</h1>
           <p className="text-sm text-[var(--luxe-text-muted)]">/{vendorProfile?.storeSlug}</p>
         </div>
         <Link
           href="/vendor/products/new"
-          className="inline-block rounded-md bg-[var(--luxe-text)] text-[var(--luxe-white)] py-3 px-6 text-xs tracking-[0.24em] uppercase hover:bg-[var(--luxe-cta-hover)] transition-colors"
+          className="inline-flex w-full items-center justify-center rounded-md bg-[var(--luxe-text)] px-6 py-3 text-xs uppercase tracking-[0.24em] text-[var(--luxe-white)] transition-colors hover:bg-[var(--luxe-cta-hover)] sm:w-auto"
         >
           Add Product
         </Link>
       </div>
 
       {/* Stats */}
-      <div className="grid grid-cols-3 gap-4">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
         {[
           { label: 'Products', value: products.length },
           { label: 'Total Earnings', value: `$${(vendorProfile?.totalEarnings ?? 0).toFixed(2)}` },

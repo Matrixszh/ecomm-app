@@ -52,7 +52,7 @@ export default function ProductDetailClient({ product, relatedProducts }: Props)
 
   return (
     <div className="bg-[#fbf8f5] px-3 sm:px-5 lg:px-6">
-      <div className="mx-auto max-w-[1420px] bg-[#fffdfb] px-5 pb-20 pt-8 sm:px-8 lg:px-10 lg:pt-10">
+      <div className="mx-auto max-w-[1420px] bg-[#fffdfb] px-4 pb-16 pt-6 sm:px-8 sm:pb-20 sm:pt-8 lg:px-10 lg:pt-10">
         <div className="grid gap-12 lg:grid-cols-[1.35fr_0.75fr] lg:gap-24">
           <section>
             <div className="relative aspect-[1.03] overflow-hidden rounded-[5px] bg-[#202629]">
@@ -66,7 +66,7 @@ export default function ProductDetailClient({ product, relatedProducts }: Props)
             </div>
 
             {images.length > 1 && (
-              <div className="mt-5 grid grid-cols-2 gap-5">
+              <div className="mt-4 grid grid-cols-4 gap-2 sm:mt-5 sm:gap-3">
                 {images.map((image, index) => {
                   const imageUrl = image.url && !image.url.startsWith('http') && !image.url.startsWith('/') ? `/${image.url}` : image.url;
                   const publicId = image.publicId;
@@ -86,7 +86,7 @@ export default function ProductDetailClient({ product, relatedProducts }: Props)
               <span className="rounded-full bg-[#f3d99d] px-3 py-1 text-[9px] text-[#80642d]">Bespoke</span>
               <span>Signature Series</span>
             </div>
-            <h1 className="mt-7 max-w-[360px] font-display text-[42px] leading-[0.98] text-[#29231f] sm:text-[50px]">{product.name}</h1>
+            <h1 className="mt-6 max-w-none break-words font-display text-[32px] leading-[1.02] text-[#29231f] sm:text-[42px] lg:max-w-[420px] lg:text-[50px]">{product.name}</h1>
             <p className="mt-5 font-display text-[21px] italic text-[#a18152]">{product.category?.name || 'Atelier Collection'}</p>
             <div className="mt-7 flex items-baseline gap-4 border-b border-[#f0e4df] pb-8">
               <span className="font-display text-[27px] text-[#302924]">₹{product.price.toLocaleString('en-IN', { minimumFractionDigits: 2 })}</span>

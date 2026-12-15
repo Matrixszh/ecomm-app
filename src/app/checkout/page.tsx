@@ -249,7 +249,7 @@ export default function CheckoutPage() {
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-20 w-full">
-      <div className="flex items-end justify-between gap-8">
+      <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <p className="text-xs tracking-[0.28em] uppercase text-(--luxe-outline)">Secure Checkout</p>
           <h1 className="mt-4 text-3xl md:text-4xl font-playfair text-(--luxe-text)">Checkout</h1>

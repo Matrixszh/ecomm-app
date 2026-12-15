@@ -8,7 +8,7 @@ export default function Toast() {
   const { toasts, removeToast } = useUIStore();
 
   return (
-    <div className="fixed top-4 right-4 z-[100] flex flex-col gap-2">
+    <div className="fixed top-4 right-4 left-4 z-[100] flex flex-col gap-2 sm:left-auto sm:w-[min(360px,calc(100vw-2rem))]">
       <AnimatePresence>
         {toasts.map((toast) => (
           <motion.div
@@ -16,7 +16,7 @@ export default function Toast() {
             initial={{ opacity: 0, y: -20, scale: 0.9 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, scale: 0.9, transition: { duration: 0.2 } }}
-            className={`flex items-center gap-3 p-4 shadow-[0_24px_48px_-12px_rgba(28,28,24,0.18)] min-w-[300px] border ${
+            className={`flex w-full items-center gap-3 border p-4 shadow-[0_24px_48px_-12px_rgba(28,28,24,0.18)] ${
               toast.type === 'success'
                 ? 'bg-[#ffffff] border-[#d0c5af]'
                 : toast.type === 'error'

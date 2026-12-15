@@ -208,7 +208,7 @@ export default function VendorProductForm({ initialData = null }: VendorProductF
           {/* Pricing */}
           <div className="space-y-6">
             <p className="text-sm font-display font-medium tracking-[0.24em] uppercase text-[var(--luxe-text)] pb-2">Pricing</p>
-            <div className="grid grid-cols-2 gap-6">
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
               <form.Field
                 name="price"
                 validators={{ onBlur: ({ value }) => { const r = vendorProductSchema.shape.price.safeParse(value); return r.success ? undefined : r.error.issues[0].message; } }}
@@ -250,7 +250,7 @@ export default function VendorProductForm({ initialData = null }: VendorProductF
           {/* Inventory */}
           <div className="space-y-6">
             <p className="text-sm font-display font-medium tracking-[0.24em] uppercase text-[var(--luxe-text)] pb-2">Inventory</p>
-            <div className="grid grid-cols-2 gap-6">
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
               <form.Field
                 name="sku"
                 validators={{ onBlur: ({ value }) => { const r = vendorProductSchema.shape.sku.safeParse(value); return r.success ? undefined : r.error.issues[0].message; } }}

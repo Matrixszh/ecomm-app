@@ -46,7 +46,7 @@ export default function CartPage() {
           <div className="divide-y divide-(--luxe-outline-light) mt-4">
             {items.map((item, index) => (
               <div key={`${item.product}-${index}`} className="py-6 flex flex-col md:grid md:grid-cols-12 md:items-center gap-4">
-                <div className="col-span-6 flex gap-4">
+                <div className="col-span-6 flex min-w-0 gap-4">
                   <div className="w-24 h-24 relative bg-(--luxe-surface) overflow-hidden flex-shrink-0 border border-(--luxe-outline-light)">
                     {item.image ? (
                       <CldImage src={item.image} alt={item.name} fill className="object-cover" sizes="96px" />
@@ -56,7 +56,7 @@ export default function CartPage() {
                       </div>
                     )}
                   </div>
-                  <div className="flex flex-col justify-center">
+                  <div className="flex min-w-0 flex-col justify-center">
                     <Link href={`/shop/${item.product}`} className="text-(--luxe-text) font-medium hover:underline underline-offset-8 decoration-(--luxe-gold) transition-colors line-clamp-2 hover:text-(--luxe-primary)">
                       {item.name}
                     </Link>
