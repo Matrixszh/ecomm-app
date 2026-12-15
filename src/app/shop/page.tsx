@@ -77,9 +77,9 @@ function ShopContent() {
 
   return (
     <div className="bg-(--luxe-background) px-3 pb-0 sm:px-5 lg:px-6">
-      <div className="mx-auto min-h-[calc(100vh-100px)] max-w-[1420px] bg-(--luxe-white) px-6 pb-24 pt-10 sm:px-10 lg:px-14 lg:pt-12">
+      <div className="mx-auto min-h-[calc(100vh-100px)] max-w-[1420px] bg-(--luxe-white) px-4 pb-16 pt-8 sm:px-10 sm:pb-24 sm:pt-10 lg:px-14 lg:pt-12">
         <header className="max-w-[760px]">
-          <h1 className="font-display text-[43px] leading-[1.02] text-(--luxe-text) sm:text-[50px] lg:text-[56px]">
+          <h1 className="break-words font-display text-[32px] leading-[1.05] text-(--luxe-text) sm:text-[50px] lg:text-[56px]">
             {categoryName}
           </h1>
           <p className="mt-4 max-w-[650px] text-[15px] leading-6 text-(--luxe-text-muted) sm:text-base">
@@ -87,7 +87,7 @@ function ShopContent() {
           </p>
         </header>
 
-        <div className="mt-12 flex items-center justify-between border-b border-(--luxe-outline-light) pb-4 md:hidden">
+        <div className="mt-8 flex flex-wrap items-center justify-between gap-3 border-b border-(--luxe-outline-light) pb-4 md:hidden">
           <button
             type="button"
             onClick={() => setShowFilters(true)}
@@ -95,12 +95,12 @@ function ShopContent() {
           >
             Filters
           </button>
-          <label className="flex items-center gap-2 text-[11px] uppercase tracking-[0.18em] text-(--luxe-text-muted)">
-            Sort by
+          <label className="flex min-w-0 items-center gap-2 text-[11px] uppercase tracking-[0.18em] text-(--luxe-text-muted)">
+            <span className="shrink-0">Sort by</span>
             <select
               value={currentSort}
               onChange={(event) => updateFilter('sort', event.target.value)}
-              className="bg-transparent text-[11px] uppercase tracking-[0.12em] text-(--luxe-text-muted) focus:outline-none focus:text-(--luxe-primary)"
+              className="min-w-0 max-w-[9.5rem] bg-transparent text-[11px] uppercase tracking-[0.12em] text-(--luxe-text-muted) focus:outline-none focus:text-(--luxe-primary)"
             >
               <option value="newest">Newest</option>
               <option value="price_asc">Price (Low)</option>

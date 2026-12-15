@@ -67,7 +67,7 @@ export default function Register() {
   };
 
   return (
-    <div className="relative isolate h-full flex flex-col md:flex-row overflow-hidden bg-(--luxe-background)">
+    <div className="relative isolate flex h-auto min-h-full flex-col overflow-x-hidden bg-(--luxe-background) md:h-full md:flex-row md:overflow-hidden">
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
         <GhostFibers
           lineColor="#785460"
@@ -99,10 +99,10 @@ export default function Register() {
           paused={false}
         />
       </div>
-      <div className="relative z-10  md:flex md:w-2/5 flex-col justify-center items-center p-12 overflow-hidden border-r border-(--luxe-outline-light) bg-(--luxe-white)/5 backdrop-blur-sm">
+      <div className="relative z-10 flex flex-col items-center justify-center overflow-hidden border-b border-(--luxe-outline-light) bg-(--luxe-white)/5 px-6 py-8 backdrop-blur-sm md:w-2/5 md:border-r md:border-b-0 md:p-12">
         <div className="relative z-10 text-center">
           <p className="text-xs tracking-[0.28em] uppercase text-white">NM Decor</p>
-          <h1 className="mt-6 text-5xl font-playfair text-white tracking-[0.18em] uppercase">NM Decor</h1>
+          <h1 className="mt-3 font-playfair text-3xl uppercase tracking-[0.14em] text-white sm:text-5xl md:mt-6 md:tracking-[0.18em]">NM Decor</h1>
           <p className="mt-4 text-sm text-white max-w-sm">
             Join for early access to launches and private drops.
           </p>

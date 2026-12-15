@@ -36,15 +36,15 @@ export default function AccountLayout({ children }: { children: React.ReactNode 
       <h1 className="mt-4 text-3xl font-playfair text-[#1c1c18] mb-10">My Account</h1>
       
       <div className="flex flex-col md:flex-row gap-8">
-        <aside className="w-full md:w-64 flex-shrink-0">
-          <nav className="flex flex-col space-y-1 border border-[#d0c5af] bg-[#ffffff] p-3">
+        <aside className="w-full shrink-0 md:w-64">
+          <nav className="flex gap-1 overflow-x-auto border border-[#d0c5af] bg-[#ffffff] p-2 md:flex-col md:space-y-1 md:overflow-visible md:p-3">
             {navItems.map((item) => {
               const isActive = pathname === item.href;
               return (
                 <Link
                   key={item.name}
                   href={item.href}
-                  className={`flex items-center gap-3 px-4 py-3 transition-colors ${
+                  className={`flex shrink-0 items-center gap-3 whitespace-nowrap px-4 py-3 transition-colors md:shrink ${
                     isActive 
                       ? 'text-[#1c1c18] underline underline-offset-8 decoration-[#d4af37]' 
                       : 'text-[#4d4635] hover:bg-[#f6f3ed] hover:text-[#1c1c18]'
@@ -57,7 +57,7 @@ export default function AccountLayout({ children }: { children: React.ReactNode 
             })}
             <button
               onClick={logout}
-              className="flex items-center gap-3 px-4 py-3 transition-colors text-[#8f0402] hover:bg-[#f6f3ed] w-full text-left border-t border-[#d0c5af] mt-2 pt-4"
+              className="flex shrink-0 items-center gap-3 whitespace-nowrap border-t border-[#d0c5af] px-4 py-3 text-left text-[#8f0402] transition-colors hover:bg-[#f6f3ed] md:mt-2 md:w-full md:pt-4"
             >
               <LogOut className="w-5 h-5" />
               <span className="font-medium">Sign Out</span>

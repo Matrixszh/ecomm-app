@@ -47,7 +47,7 @@ const handleProductClick = (id: string) => {
   if (error) return <p className="text-sm text-[var(--luxe-error)] p-8">{error}</p>;
 
   return (
-    <div className="space-y-4 bg-[var(--luxe-background)] text-[var(--luxe-text)]">
+    <div className="space-y-4 bg-[var(--luxe-background)] px-4 py-8 text-[var(--luxe-text)] sm:px-6 lg:px-8">
       <h1 className="text-2xl font-medium text-[var(--luxe-text)] font-display">Products</h1>
       {products.length === 0 ? (
         <p className="text-sm text-[var(--luxe-text-muted)]">No products yet.</p>

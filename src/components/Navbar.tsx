@@ -174,11 +174,11 @@ export default function Navbar() {
 
   return (
     <nav className="fixed w-full top-0 z-50 border-b border-[var(--luxe-border-rose)] bg-[var(--luxe-white)]/70 shadow-[0_4px_18px_rgba(136,19,55,0.04)] backdrop-blur-md">
-      <div className="mx-auto max-w-full px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-full px-3 sm:px-6 lg:px-8">
         <div className="flex min-h-[72px] items-center">
-          <div className="flex w-full items-center gap-4">
+          <div className="flex w-full items-center gap-2 sm:gap-4">
             {/* Desktop Navigation */}
-            <div className="hidden min-w-0 flex-1 items-center gap-7 md:flex">
+            <div className="hidden min-w-0 flex-1 items-center gap-4 lg:flex xl:gap-7">
               <Link
                 href="/"
                 className={`shrink-0 text-[var(--luxe-text)] ${
@@ -190,7 +190,7 @@ export default function Navbar() {
                 {isHome ? 'NMDecor' : 'NMDecor'}
               </Link>
 
-              <div className="flex min-w-0 items-center gap-6">
+              <div className="flex min-w-0 items-center gap-4 xl:gap-6">
                 {desktopNavItems.map((item) => (
                   <Link
                     key={item.label}
@@ -204,7 +204,7 @@ export default function Navbar() {
             </div>
 
             {/* Mobile Navigation */}
-            <div className="flex min-w-0 flex-1 items-center gap-3 md:hidden">
+            <div className="flex min-w-0 flex-1 items-center gap-2 lg:hidden">
               <button
                 className="p-2 text-[var(--luxe-text)] transition-colors hover:text-[var(--luxe-secondary)]"
                 onClick={() => {
@@ -227,7 +227,7 @@ export default function Navbar() {
 
               <Link
                 href="/"
-                className={`font-display text-lg ${
+                className={`truncate font-display text-base sm:text-lg ${
                   isHome
                     ? 'tracking-[0.12em]'
                     : 'tracking-[0.08em]'
@@ -238,12 +238,12 @@ export default function Navbar() {
             </div>
 
             {/* Right Side Actions */}
-            <div className="flex shrink-0 items-center justify-end gap-2 sm:gap-3">
+            <div className="flex shrink-0 items-center justify-end gap-0.5 sm:gap-3">
               {/* Search */}
               <button
                 type="button"
                 onClick={openSearch}
-                className="hidden h-9 min-w-[250px] items-center gap-2 rounded-full border border-[var(--luxe-outline-light)] bg-[var(--luxe-surface)] px-4 text-left text-[11px] tracking-[0.04em] text-[var(--luxe-text)] transition-colors hover:border-[var(--luxe-primary)] md:flex"
+                className="hidden h-9 w-[200px] items-center gap-2 rounded-full border border-[var(--luxe-outline-light)] bg-[var(--luxe-surface)] px-4 text-left text-[11px] tracking-[0.04em] text-[var(--luxe-text)] transition-colors hover:border-[var(--luxe-primary)] lg:flex xl:w-[250px]"
                 aria-label="Search heritage pieces"
               >
                 <Search
@@ -259,19 +259,17 @@ export default function Navbar() {
               </button>
 
               {/* Mobile Search */}
-              {isHome ? (
-                <button
-                  type="button"
-                  onClick={openSearch}
-                  className="p-2 text-[var(--luxe-text)] transition-colors hover:text-[var(--luxe-secondary)] md:hidden"
-                  aria-label="Search"
-                >
-                  <Search
-                    className="h-[18px] w-[18px]"
-                    strokeWidth={1.7}
-                  />
-                </button>
-              ) : null}
+              <button
+                type="button"
+                onClick={openSearch}
+                className="p-2 text-[var(--luxe-text)] transition-colors hover:text-[var(--luxe-secondary)] lg:hidden"
+                aria-label="Search"
+              >
+                <Search
+                  className="h-[18px] w-[18px]"
+                  strokeWidth={1.7}
+                />
+              </button>
 
               {/* Wishlist */}
               <Link
@@ -406,7 +404,7 @@ export default function Navbar() {
 
         {/* Mobile Menu */}
         {mobileMenuOpen && (
-          <div className="border-t border-[#eee7e1] bg-white px-4 pt-2 pb-6 md:hidden">
+          <div className="border-t border-[#eee7e1] bg-white px-4 pt-2 pb-6 lg:hidden">
             <div className="space-y-1">
               {mobileNavItems.map((item) => (
                 <Link

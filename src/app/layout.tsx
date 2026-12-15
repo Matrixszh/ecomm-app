@@ -246,7 +246,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={cn(playfair.variable, dmSans.variable, "font-sans", geist.variable)}>
-      <body className="min-h-screen bg-background font-sans text-foreground antialiased flex flex-col">
+      <body className="flex min-h-screen min-w-0 flex-col overflow-x-clip bg-background font-sans text-foreground antialiased">
         <Suspense fallback={<div className="h-[92px] w-full bg-[#f6e7eb]" />}>
           <Navbar />
         </Suspense>

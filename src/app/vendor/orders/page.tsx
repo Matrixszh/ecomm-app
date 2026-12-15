@@ -69,7 +69,7 @@ export default function VendorOrdersPage() {
   );
 
   return (
-    <div className="space-y-6 bg-[var(--luxe-background)] text-[var(--luxe-text)]">
+    <div className="space-y-6 bg-[var(--luxe-background)] px-4 py-8 text-[var(--luxe-text)] sm:px-6 lg:px-8">
       <div>
         <p className="text-xs tracking-[0.28em] uppercase text-[var(--luxe-text-muted)]">Vendor</p>
         <h1 className="mt-1 text-2xl font-display font-normal text-[var(--luxe-primary)]">Orders</h1>
@@ -122,9 +122,9 @@ export default function VendorOrdersPage() {
                 {/* Items */}
                 <div className="mt-4 border-t border-[var(--luxe-outline-light)] pt-4 space-y-2">
                   {myItems.map((item, i) => (
-                    <div key={i} className="flex justify-between text-sm">
-                      <span className="text-[var(--luxe-text-muted)]">{item.quantity} × {item.name}</span>
-                      <span className="text-[var(--luxe-text)]">₹{(item.price * item.quantity).toFixed(2)}</span>
+                    <div key={i} className="flex justify-between gap-3 text-sm">
+                      <span className="min-w-0 text-[var(--luxe-text-muted)]">{item.quantity} × {item.name}</span>
+                      <span className="shrink-0 text-[var(--luxe-text)]">₹{(item.price * item.quantity).toFixed(2)}</span>
                     </div>
                   ))}
                 </div>

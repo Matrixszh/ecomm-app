@@ -131,8 +131,8 @@ export default function SearchModal() {
                             )
                           ) : null}
                         </div>
-                        <div className="flex-1">
-                          <h4 className="text-[#1c1c18] font-medium">{product.name}</h4>
+                        <div className="min-w-0 flex-1">
+                          <h4 className="truncate font-medium text-[#1c1c18]">{product.name}</h4>
                           <p className="text-sm text-[#4d4635]">₹{product.price}</p>
                         </div>
                       </Link>

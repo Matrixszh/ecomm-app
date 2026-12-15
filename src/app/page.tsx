@@ -32,13 +32,13 @@ export default function Home() {
               width={1600}
               height={920}
               priority
-              className="h-[100vh] w-full object-cover object-center sm:h-[640px] lg:h-[760px]"
+              className="h-[72vh] min-h-[520px] w-full object-cover object-center sm:h-[640px] sm:min-h-0 lg:h-[760px]"
             />
-            <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(255,255,255,0.6)_0%,rgba(255,255,255,0.6)_48%,transparent_78%)]" />
-            <div className="absolute inset-0 px-6 py-10 sm:px-8 sm:py-12 lg:px-10 lg:py-16">
-              <div className="w-full md:max-w-[360px] pt-[30vh] sm:pt-20 lg:pt-24 text-center md:text-left">
+            <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(255,255,255,0.15)_0%,rgba(255,255,255,0.78)_55%,rgba(255,255,255,0.92)_100%)] md:bg-[linear-gradient(90deg,rgba(255,255,255,0.72)_0%,rgba(255,255,255,0.5)_42%,transparent_74%)]" />
+            <div className="absolute inset-0 flex items-end px-5 py-8 sm:px-8 sm:py-12 md:items-start lg:px-10 lg:py-16">
+              <div className="w-full pb-2 text-center md:max-w-[420px] md:pb-0 md:pt-16 md:text-left lg:pt-24">
                 <p className="text-[10px] uppercase tracking-[0.34em] text-[var(--luxe-primary)]">Est. 1924 · Heritage Home</p>
-                <h1 className="mt-5 font-display text-[42px] leading-[0.98] text-[var(--luxe-text)] sm:text-[56px] lg:text-[64px]">
+                <h1 className="mt-5 font-display text-[36px] leading-[0.98] text-[var(--luxe-text)] sm:text-[56px] lg:text-[64px]">
                   Luminous Living.
                   <br />
                   <span className="italic">Artisan Form.</span>
@@ -97,12 +97,15 @@ export default function Home() {
               </Link>
             ))}
           </div>
+          <Link href="/shop" className="mt-8 block text-center text-[11px] text-[var(--luxe-text)] sm:hidden">
+            View All Collections
+          </Link>
         </section>
 
         <section id="design-philosophy" className="border-t border-[var(--luxe-outline-light)] bg-[#faeaed] px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
-          <div className="grid items-center gap-1 lg:grid-cols-[1.45fr_0.9fr] h-[80vh] md:h-[110vh] lg:h-[80vh]">
-            <div className="grid gap-1 sm:grid-cols-1 pr-0 sm:pr-5 ">
-              <div className="relative min-h-[260px] overflow-hidden bg-[var(--luxe-deep-burgundy)] sm:min-h-[500px]">
+          <div className="grid items-center gap-8 lg:h-[80vh] lg:grid-cols-[1.45fr_0.9fr] lg:gap-1">
+            <div className="grid gap-1 lg:pr-5">
+              <div className="relative min-h-[240px] overflow-hidden bg-[var(--luxe-deep-burgundy)] sm:min-h-[420px] lg:min-h-[500px]">
                 <Image
                   src="/design.jpg"
                   alt="Architectural interior"
@@ -133,7 +136,7 @@ export default function Home() {
                   <span className="ml-1">Ethically sourced raw materials</span>
                 </li>
               </ul>
-              <Link href="/shop" className="pl-8 mt-6 lg:mt-8 inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.22em] text-[var(--luxe-primary)] transition-colors hover:text-[var(--luxe-secondary)] mx-auto lg:mx-0">
+              <Link href="/shop" className="mx-auto mt-6 inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.22em] text-[var(--luxe-primary)] transition-colors hover:text-[var(--luxe-secondary)] lg:mx-0 lg:mt-8">
                 Explore Our Store <ArrowRight className="h-3.5 w-3.5" />
               </Link>
             </div>

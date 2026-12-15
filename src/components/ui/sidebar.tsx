@@ -118,10 +118,10 @@ export const MobileSidebar = ({
         )}
         {...props}
       >
-        <div className="flex w-[6vw] justify-end">
+        <div className="flex justify-start">
           <button
             type="button"
-            className="relative z-20 rounded-md p-2 text-white transition-colors hover:bg-white/5 dark:text-neutral-200 dark:hover:bg-white/10"
+            className="relative z-20 rounded-md p-2 text-[var(--luxe-text)] transition-colors hover:bg-black/5"
             onClick={() => setOpen(!open)}
             aria-label={open ? 'Close admin navigation' : 'Open admin navigation'}
             aria-expanded={open}
